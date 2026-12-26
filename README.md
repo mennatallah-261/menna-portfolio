@@ -1,6 +1,6 @@
-# Menna Tallah Ahmed — Lavender Portfolio
+# Menna Tallah Ahmed —  Portfolio
 
-A responsive student portfolio in lavender, mauve, and soft neutral tones.
+A responsive student portfolio.
 
 ## Included sections
 - About, skills, and selected projects
